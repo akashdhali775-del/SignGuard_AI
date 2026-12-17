@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+tensorflow
+opencv-python
+numpy
+pandas
+scikit-learn
+pillow
+sqlalchemy
+python-multipart
+pymupdf
+pydantic-settings
+python-dotenv
+passlib[bcrypt]
+

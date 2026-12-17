@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111a31">
+  <title>SignGuard AI | Recognition Workspace</title><link rel="stylesheet" href="css/styles.css"><script defer src="js/app.js"></script>
+</head>
+<body data-page-title="Welcome">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html" aria-label="SignGuard AI home"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 6v5.5c0 5.2-3.4 8.4-8 10.2-4.6-1.8-8-5-8-10.2V6l8-3.2Z" fill="none" stroke="white" stroke-width="1.8"/><path d="m8.5 12 2.2 2.2 4.8-5" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>SignGuard AI<small>Recognition suite</small></span></a>
+      <nav aria-label="Main navigation"><div class="nav-label">Workspace</div><div class="nav-list">
+        <a class="nav-link" data-nav-link href="dashboard.html"><span class="nav-icon">⌂</span>Dashboard</a><a class="nav-link" data-nav-link href="digit.html"><span class="nav-icon">7</span>Digits</a><a class="nav-link" data-nav-link href="character.html"><span class="nav-icon">A</span>Characters</a><a class="nav-link" data-nav-link href="signature.html"><span class="nav-icon">✍</span>Signatures</a><a class="nav-link" data-nav-link href="handwriting.html"><span class="nav-icon">≋</span>Handwriting OCR</a><a class="nav-link" data-nav-link href="history.html"><span class="nav-icon">◷</span>History</a>
+      </div></nav>
+      <div class="sidebar-spacer"></div><div class="backend-card"><div class="backend-card-title">API connection</div><div class="status-line"><span class="status-dot"></span><span data-backend-status data-status-label>Checking backend…</span></div><div class="status-caption">127.0.0.1:8000</div></div><div class="sidebar-foot">Local workspace · Existing models</div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar"><div class="crumb">SignGuard AI <span>/</span> <strong data-page-crumb>Welcome</strong></div><div class="topbar-right"><div class="top-status"><span class="status-dot"></span><span data-backend-status data-status-label>Checking backend…</span></div><span class="avatar">SG</span></div></header>
+      <main class="page-content">
+        <section class="hero"><div class="hero-content"><p class="eyebrow">SignGuard AI · Local workspace</p><h1>Make every mark easier to understand.</h1><p>Explore four recognition tools for digits, characters, signatures, and handwritten words. Upload an image to send it to the local SignGuard API.</p><div class="hero-actions"><a class="button button-white" href="dashboard.html">Open dashboard <span>→</span></a><a class="button" style="color:#fff;background:#ffffff20;border:1px solid #ffffff40" href="http://127.0.0.1:8000/docs" target="_blank" rel="noreferrer">View API docs</a></div></div></section>
+        <div class="section-heading"><div><p class="eyebrow">Recognition tools</p><h2>Choose a module</h2></div><span class="muted small">Powered by existing checkpoints</span></div>
+        <section class="module-grid" aria-label="Recognition modules">
+          <a class="module-card card" href="digit.html"><span class="module-icon tone-purple">7</span><h3>Digit Recognition</h3><p>Classify a single handwritten digit from an image.</p><span class="module-link">Open digit tool <span>→</span></span></a>
+          <a class="module-card card" href="character.html"><span class="module-icon tone-teal">A</span><h3>Character Recognition</h3><p>Recognize one handwritten EMNIST letter.</p><span class="module-link">Open character tool <span>→</span></span></a>
+          <a class="module-card card" href="signature.html"><span class="module-icon tone-orange">✍</span><h3>Signature Verification</h3><p>Check a signature image with the CEDAR classifier.</p><span class="module-link">Open signature tool <span>→</span></span></a>
+          <a class="module-card card" href="handwriting.html"><span class="module-icon tone-blue">≋</span><h3>Handwriting OCR</h3><p>Transcribe an IAM-style handwritten word.</p><span class="module-link">Open handwriting tool <span>→</span></span></a>
+        </section>
+        <p class="footer-note">Handwriting OCR uses experimental preprocessing and is not production-validated.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

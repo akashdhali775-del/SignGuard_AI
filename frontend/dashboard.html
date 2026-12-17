@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111a31">
+  <title>Dashboard | SignGuard AI</title><link rel="stylesheet" href="css/styles.css"><script defer src="js/app.js"></script>
+</head>
+<body data-page-title="Dashboard">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 6v5.5c0 5.2-3.4 8.4-8 10.2-4.6-1.8-8-5-8-10.2V6l8-3.2Z" fill="none" stroke="white" stroke-width="1.8"/><path d="m8.5 12 2.2 2.2 4.8-5" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>SignGuard AI<small>Recognition suite</small></span></a>
+      <nav aria-label="Main navigation"><div class="nav-label">Workspace</div><div class="nav-list">
+        <a class="nav-link" data-nav-link href="dashboard.html"><span class="nav-icon">⌂</span>Dashboard</a><a class="nav-link" data-nav-link href="digit.html"><span class="nav-icon">7</span>Digits</a><a class="nav-link" data-nav-link href="character.html"><span class="nav-icon">A</span>Characters</a><a class="nav-link" data-nav-link href="signature.html"><span class="nav-icon">✍</span>Signatures</a><a class="nav-link" data-nav-link href="handwriting.html"><span class="nav-icon">≋</span>Handwriting OCR</a><a class="nav-link" data-nav-link href="history.html"><span class="nav-icon">◷</span>History</a>
+      </div></nav>
+      <div class="sidebar-spacer"></div><div class="backend-card"><div class="backend-card-title">API connection</div><div class="status-line"><span class="status-dot"></span><span data-backend-status data-status-label>Checking backend…</span></div><div class="status-caption">127.0.0.1:8000</div></div><div class="sidebar-foot">Local workspace · Existing models</div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar"><div class="crumb">SignGuard AI <span>/</span> <strong data-page-crumb>Dashboard</strong></div><div class="topbar-right"><div class="top-status"><span class="status-dot"></span><span data-backend-status data-status-label>Checking backend…</span></div><span class="avatar">SG</span></div></header>
+      <main class="page-content">
+        <section class="page-head"><p class="eyebrow">Overview</p><h1>Your recognition workspace</h1><p class="subhead">Run image-based recognition with the models already configured in your local SignGuard API.</p></section>
+        <section class="stats-grid" aria-label="Usage summary">
+          <div class="stat-card card"><span class="stat-symbol">◉</span><div><div class="stat-value" data-total-runs>0</div><div class="stat-label">Recent requests on this browser</div></div></div>
+          <div class="stat-card card"><span class="stat-symbol">▦</span><div><div class="stat-value">4</div><div class="stat-label">Available recognition modules</div></div></div>
+          <div class="stat-card card"><span class="stat-symbol">⌁</span><div><div class="stat-value" style="font-size:17px">Local API</div><div class="stat-label">Connected at 127.0.0.1:8000</div></div></div>
+        </section>
+        <div class="section-heading"><div><p class="eyebrow">Tools</p><h2>Recognition modules</h2></div></div>
+        <section class="module-grid" aria-label="Recognition modules">
+          <a class="module-card card" href="digit.html"><span class="module-icon tone-purple">7</span><h3>Digit Recognition</h3><p>MNIST classifier for a single handwritten number.</p><span class="module-link">Open module <span data-module-runs="digits">0</span></span></a>
+          <a class="module-card card" href="character.html"><span class="module-icon tone-teal">A</span><h3>Character Recognition</h3><p>EMNIST Letters classifier for a single character.</p><span class="module-link">Open module <span data-module-runs="characters">0</span></span></a>
+          <a class="module-card card" href="signature.html"><span class="module-icon tone-orange">✍</span><h3>Signature Verification</h3><p>CEDAR model classifies an uploaded signature as genuine or forged.</p><span class="module-link">Open module <span data-module-runs="signatures">0</span></span></a>
+          <a class="module-card card" href="handwriting.html"><span class="module-icon tone-blue">≋</span><h3>Handwriting Word OCR</h3><p>IAM CRNN transcription. Results remain experimental.</p><span class="module-link">Open module <span data-module-runs="handwriting">0</span></span></a>
+        </section>
+        <div class="section-heading"><div><p class="eyebrow">Latest activity</p><h2>Recent recognition</h2></div><a class="button button-outline" href="history.html">View history →</a></div>
+        <section class="card activity-list" data-recent-list aria-live="polite"></section>
+        <p class="footer-note">Request history is stored in this browser only. IAM preprocessing and accuracy are experimental.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,78 @@
+SignGuard AI project structure
+Root: E:\SignGuard_AI
+Generated folders excluded: .venv, node_modules, __pycache__, .git, test/type/lint caches, dist, build, coverage
+
+E:\SignGuard_AI\
+|-- backend/
+|   |-- artifacts/
+|   |   |-- character/
+|   |   |   +-- character_model.keras (10,596,069 bytes)
+|   |   +-- digit/
+|   |       +-- digit_model.keras (2,740,195 bytes)
+|   |-- src/
+|   |   |-- api/
+|   |   |   +-- routes/
+|   |   |       |-- digit.py
+|   |   |       +-- documents.py
+|   |   |-- core/
+|   |   |   +-- config.py
+|   |   |-- models/
+|   |   |   +-- digit.py
+|   |   |-- services/
+|   |   |   |-- document_processor.py
+|   |   |   |-- handwriting_detector.py
+|   |   |   +-- preprocessing.py
+|   |   |-- __init__.py
+|   |   +-- main.py
+|   |-- database.py
+|   |-- handwriting_api.py
+|   |-- requirements.txt
+|   +-- signature_api.py
+|-- database/
+|   +-- .gitkeep
+|-- frontend/
+|   |-- css/
+|   |   +-- .gitkeep
+|   |-- js/
+|   |   +-- .gitkeep
+|   |-- dashboard.html
+|   |-- handwriting.html
+|   |-- history.html
+|   |-- index.html
+|   +-- signature.html
+|-- ml/
+|   |-- handwriting/
+|   |   |-- character_model.py
+|   |   |-- digit_model.py
+|   |   |-- iam_ocr.py
+|   |   |-- preprocessing.py
+|   |   +-- text_recognition.py
+|   +-- signature/
+|       |-- cnn_model.py
+|       |-- preprocessing.py
+|       |-- siamese_model.py
+|       +-- verification.py
+|-- models/
+|   |-- handwriting/
+|   |   +-- .gitkeep
+|   +-- signature/
+|       +-- .gitkeep
+|-- scripts/
+|   +-- test_digit_model.py
+|-- tests/
+|   +-- .gitkeep
+|-- project_structure.txt
+|-- README.md
++-- requirements.txt
+
+AI MODULES
+1. MNIST digit recognition: backend/src/models/digit.py, backend/src/api/routes/digit.py, ml/handwriting/digit_model.py; trained artifact: backend/artifacts/digit/digit_model.keras
+2. EMNIST character recognition: ml/handwriting/character_model.py; trained artifact: backend/artifacts/character/character_model.keras
+3. IAM handwriting recognition: ml/handwriting/iam_ocr.py, ml/handwriting/text_recognition.py; no .keras or .h5 artifact found
+4. CEDAR signature verification: ml/signature/verification.py, ml/signature/cnn_model.py, ml/signature/siamese_model.py; no .keras or .h5 artifact found
+
+MODEL FILE SUMMARY
+backend\artifacts\character\character_model.keras - 10,596,069 bytes (10.11 MiB)
+backend\artifacts\digit\digit_model.keras - 2,740,195 bytes (2.61 MiB)
+
+Dataset files: none found in the included project tree.

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111a31"><title>Recognition History | SignGuard AI</title><link rel="stylesheet" href="css/styles.css"><script defer src="js/app.js"></script></head>
+<body data-page-title="History">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 6v5.5c0 5.2-3.4 8.4-8 10.2-4.6-1.8-8-5-8-10.2V6l8-3.2Z" fill="none" stroke="white" stroke-width="1.8"/><path d="m8.5 12 2.2 2.2 4.8-5" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>SignGuard AI<small>Recognition suite</small></span></a>
+      <nav aria-label="Main navigation"><div class="nav-label">Workspace</div><div class="nav-list"><a class="nav-link" data-nav-link href="dashboard.html"><span class="nav-icon">⌂</span>Dashboard</a><a class="nav-link" data-nav-link href="digit.html"><span class="nav-icon">7</span>Digits</a><a class="nav-link" data-nav-link href="character.html"><span class="nav-icon">A</span>Characters</a><a class="nav-link" data-nav-link href="signature.html"><span class="nav-icon">✍</span>Signatures</a><a class="nav-link" data-nav-link href="handwriting.html"><span class="nav-icon">≋</span>Handwriting OCR</a><a class="nav-link" data-nav-link href="history.html"><span class="nav-icon">◷</span>History</a></div></nav>
+      <div class="sidebar-spacer"></div><div class="backend-card"><div class="backend-card-title">API connection</div><div class="status-line"><span class="status-dot"></span><span data-backend-status data-status-label>Checking backend…</span></div><div class="status-caption">127.0.0.1:8000</div></div><div class="sidebar-foot">Local workspace · Existing models</div>
+    </aside>
+    <div class="main-area"><header class="topbar"><div class="crumb">SignGuard AI <span>/</span> <strong data-page-crumb>History</strong></div><div class="topbar-right"><div class="top-status"><span class="status-dot"></span><span data-backend-status data-status-label>Checking backend…</span></div><span class="avatar">SG</span></div></header>
+      <main class="page-content">
+        <section class="page-head" style="display:flex;align-items:end;justify-content:space-between;gap:18px"><div><p class="eyebrow">This browser</p><h1>Recognition History</h1><p class="subhead">Recent successful requests are stored locally in your browser. Files are not stored here.</p></div><button class="button button-danger" type="button" data-clear-history>Clear history</button></section>
+        <section class="card table-card"><div class="table-wrap"><table><thead><tr><th>Module</th><th>Image</th><th>Prediction</th><th>Confidence</th><th>Time</th></tr></thead><tbody data-history-body></tbody></table><div class="table-empty" data-history-empty>No recognition requests yet. Use a module to create your first entry.</div></div></section>
+        <p class="footer-note">History is stored in localStorage for this browser only.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

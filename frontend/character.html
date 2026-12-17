@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111a31"><title>Character Recognition | SignGuard AI</title><link rel="stylesheet" href="css/styles.css"><script defer src="js/app.js"></script><script defer src="js/recognition.js"></script></head>
+<body data-page-title="Character Recognition">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 6v5.5c0 5.2-3.4 8.4-8 10.2-4.6-1.8-8-5-8-10.2V6l8-3.2Z" fill="none" stroke="white" stroke-width="1.8"/><path d="m8.5 12 2.2 2.2 4.8-5" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>SignGuard AI<small>Recognition suite</small></span></a>
+      <nav aria-label="Main navigation"><div class="nav-label">Workspace</div><div class="nav-list"><a class="nav-link" data-nav-link href="dashboard.html"><span class="nav-icon">⌂</span>Dashboard</a><a class="nav-link" data-nav-link href="digit.html"><span class="nav-icon">7</span>Digits</a><a class="nav-link" data-nav-link href="character.html"><span class="nav-icon">A</span>Characters</a><a class="nav-link" data-nav-link href="signature.html"><span class="nav-icon">✍</span>Signatures</a><a class="nav-link" data-nav-link href="handwriting.html"><span class="nav-icon">≋</span>Handwriting OCR</a><a class="nav-link" data-nav-link href="history.html"><span class="nav-icon">◷</span>History</a></div></nav>
+      <div class="sidebar-spacer"></div><div class="backend-card"><div class="backend-card-title">API connection</div><div class="status-line"><span class="status-dot"></span><span data-backend-status data-status-label>Checking backend…</span></div><div class="status-caption">127.0.0.1:8000</div></div><div class="sidebar-foot">Local workspace · Existing models</div>
+    </aside>
+    <div class="main-area"><header class="topbar"><div class="crumb">SignGuard AI <span>/</span> <strong data-page-crumb>Character Recognition</strong></div><div class="topbar-right"><div class="top-status"><span class="status-dot"></span><span data-backend-status data-status-label>Checking backend…</span></div><span class="avatar">SG</span></div></header>
+      <main class="page-content">
+        <section class="page-head"><p class="eyebrow">EMNIST Letters model</p><h1>Character Recognition</h1><p class="subhead">Upload an image containing one handwritten letter. The existing character model returns the predicted character and confidence.</p></section>
+        <section class="recognition-layout">
+          <form class="card upload-card recognition-form" data-module="characters" data-module-label="Character Recognition" data-endpoint="/api/recognition/characters" novalidate>
+            <h2>Upload a character image</h2><p class="card-description">Use a single, centered handwritten letter in PNG or JPEG format.</p>
+            <input class="file-input" type="file" accept="image/png,image/jpeg" aria-label="Choose character image">
+            <div class="dropzone" data-dropzone role="button" tabindex="0" aria-label="Drop an image or choose a file">
+              <div class="drop-empty"><span class="upload-icon"><svg viewBox="0 0 24 24"><path d="M12 16V4m0 0L7 9m5-5 5 5M5 15v4a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-4"/></svg></span><p class="drop-title">Drag an image here</p><p class="drop-help">or <button class="browse-button" type="button" data-browse>browse files</button></p></div>
+              <div class="preview-wrap"><img class="image-preview" data-preview alt=""><div class="file-meta"><strong data-file-name></strong><span data-file-size></span><button class="button button-danger" data-remove-file type="button">Remove image</button></div></div>
+            </div>
+            <div class="upload-actions"><span class="upload-limit">PNG or JPEG · up to 5 MB</span><button class="button button-primary" data-submit type="button" disabled>Recognize character <span>→</span></button></div>
+            <div class="loading" data-loading aria-hidden="true"><span class="spinner"></span>Running character recognition…</div><div class="error-box" data-error role="alert"></div>
+          </form>
+          <aside class="card result-card" aria-live="polite"><h2>Result</h2><p class="card-description">Prediction returned by the character API.</p><div class="result-placeholder" data-result-placeholder><div><div class="result-placeholder-icon">✦</div>Upload an image and submit it to see the model response.</div></div><div class="result-content" data-result-content><p class="result-main-label" data-result-label></p><p class="result-main-value" data-result-value></p><div class="result-subgrid" data-result-metrics></div><p class="result-note" data-result-note></p></div></aside>
+        </section>
+        <section class="card guide-card" style="margin-top:18px"><h2>About this module</h2><ul class="guide-list"><li><span class="guide-number">1</span>Submit one letter at a time for the EMNIST Letters classifier.</li><li><span class="guide-number">2</span>The image is sent to <span class="api-label">POST /api/recognition/characters</span>.</li><li><span class="guide-number">3</span>Model confidence is shown as returned by the API and is not an accuracy guarantee.</li></ul></section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,106 @@
+record_type,candidate,word_id,actual,predicted,sample_cer,sample_wer,exact_match,aggregate_cer,aggregate_wer,exact_word_accuracy,preprocessing
+sample,A,a01-000u-00-00,A,e,1.0,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-00-01,MOVE,NovE,0.75,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-00-02,to,to,0.0,0,1,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-00-03,stop,stor,0.25,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-00-04,Mr.,Mrr.,0.3333333333333333,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-00-05,Gaitskell,Caitokell,0.2222222222222222,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-00-06,from,frorns,0.75,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-01-00,nominating,wominating,0.1,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-01-01,any,ay,0.3333333333333333,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-01-02,more,more,0.0,0,1,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-01-03,Labour,Labouur,0.16666666666666666,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-01-04,life,iife,0.25,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-01-05,Peers,Reers,0.2,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-02-00,is,c,1.0,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-02-01,to,t,0.5,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-02-02,be,ee,0.5,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-02-03,made,made,0.0,0,1,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-02-04,at,cl,1.0,1,0,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-02-05,a,a,0.0,0,1,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,A,a01-000u-02-06,meeting,meeting,0.0,0,1,,,,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+summary,A,ALL_20,,,,,,0.27848101265822783,0.75,0.25,grayscale; direct resize 256x64 (INTER_AREA); float32 / 255; no inversion
+sample,B,a01-000u-00-00,A,.f,2.0,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-00-01,MOVE,MovE,0.5,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-00-02,to,.to,0.5,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-00-03,stop,.top,0.25,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-00-04,Mr.,.rr.,0.6666666666666666,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-00-05,Gaitskell,Gaitskele,0.1111111111111111,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-00-06,from,.fromn,0.5,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-01-00,nominating,wominating,0.1,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-01-01,any,.ay,0.6666666666666666,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-01-02,more,more,0.0,0,1,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-01-03,Labour,Labour,0.0,0,1,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-01-04,life,1ife,0.25,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-01-05,Peers,Feers,0.2,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-02-00,is,.io,1.0,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-02-01,to,.to,0.5,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-02-02,be,.be,0.5,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-02-03,made,made,0.0,0,1,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-02-04,at,.at,0.5,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-02-05,a,.,1.0,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,B,a01-000u-02-06,meeting,meetingy,0.14285714285714285,1,0,,,,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+summary,B,ALL_20,,,,,,0.2911392405063291,0.85,0.15000000000000002,grayscale; aspect-preserving fit in 256x64; centered white padding; /255
+sample,C,a01-000u-00-00,A,e,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-00-01,MOVE,w,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-00-02,to,p,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-00-03,stop,pe,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-00-04,Mr.,v,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-00-05,Gaitskell,peeee,0.8888888888888888,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-00-06,from,p,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-01-00,nominating,p,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-01-01,any,re,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-01-02,more,eere,0.5,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-01-03,Labour,wee,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-01-04,life,ce,0.75,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-01-05,Peers,pee,0.6,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-02-00,is,e,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-02-01,to,b,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-02-02,be,eee,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-02-03,made,peee,0.75,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-02-04,at,e,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-02-05,a,c,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,C,a01-000u-02-06,meeting,p,1.0,1,0,,,,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+summary,C,ALL_20,,,,,,0.9113924050632911,1.0,0.0,grayscale; invert as 255-image; direct resize 256x64 (INTER_AREA); /255
+sample,D,a01-000u-00-00,A,s,1.0,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-00-01,MOVE,NovE,0.75,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-00-02,to,to,0.0,0,1,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-00-03,stop,stor,0.25,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-00-04,Mr.,Mrr.,0.3333333333333333,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-00-05,Gaitskell,Caitokell,0.2222222222222222,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-00-06,from,frorns,0.75,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-01-00,nominating,wominating,0.1,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-01-01,any,ay,0.3333333333333333,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-01-02,more,more,0.0,0,1,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-01-03,Labour,Labouur,0.16666666666666666,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-01-04,life,iife,0.25,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-01-05,Peers,Peers,0.0,0,1,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-02-00,is,c,1.0,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-02-01,to,t,0.5,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-02-02,be,ee,0.5,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-02-03,made,made,0.0,0,1,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-02-04,at,c,1.0,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-02-05,a,a,0.0,0,1,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,D,a01-000u-02-06,meeting,meetiny,0.14285714285714285,1,0,,,,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+summary,D,ALL_20,,,,,,0.27848101265822783,0.75,0.25,"grayscale; per-image min-max contrast normalization to [0,255]; direct resize; /255"
+sample,E,a01-000u-00-00,A,w,1.0,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-00-01,MOVE,wo,1.0,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-00-02,to,o,0.5,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-00-03,stop,pe,1.0,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-00-04,Mr.,e,1.0,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-00-05,Gaitskell,pe,0.8888888888888888,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-00-06,from,,1.0,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-01-00,nominating,pr,1.0,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-01-01,any,e,1.0,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-01-02,more,pe,0.75,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-01-03,Labour,wee,1.0,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-01-04,life,e,0.75,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-01-05,Peers,ree,0.6,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-02-00,is,,1.0,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-02-01,to,wo,0.5,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-02-02,be,ee,0.5,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-02-03,made,pe,0.75,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-02-04,at,w,1.0,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-02-05,a,w,1.0,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+sample,E,a01-000u-02-06,meeting,p,1.0,1,0,,,,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255
+summary,E,ALL_20,,,,,,0.8860759493670886,1.0,0.0,grayscale; aspect-preserving fit; centered white padding then invert (black pad); /255

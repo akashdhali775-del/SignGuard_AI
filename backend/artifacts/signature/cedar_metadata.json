@@ -1,0 +1,18 @@
+{
+    "model_name": "CEDAR Signature Verification CNN",
+    "input_shape": [
+        128,
+        256,
+        1
+    ],
+    "classes": {
+        "0": "Forged",
+        "1": "Genuine"
+    },
+    "threshold": 0.5,
+    "dataset": "CEDAR",
+    "training_images": 1824,
+    "validation_images": 384,
+    "testing_images": 432,
+    "writer_independent_split": true
+}
